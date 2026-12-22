@@ -44,6 +44,8 @@ Db2 / SQL
 
 Braian de Jesús Valenzuela
 Estudiante de último año de Análisis de Sistemas (IFTS 21) | Mainframe & Full Stack Developer
+
+
 <a href="https://www.linkedin.com/in/braian-valenzuela-dejesus">
 <img src="https://raw.githubusercontent.com/braiandejesusvalenzuela/braiandejesusvalenzuela/main/assets/btn-linkedin-v2.svg" alt="LinkedIn" width="260"/>
 </a>

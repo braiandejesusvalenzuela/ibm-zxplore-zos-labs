@@ -13,8 +13,11 @@ Consultas analíticas en Db2 sobre z/OS, JCL avanzado, navegación en terminal 3
 
 📂 Estructura del Repositorio
 
-Mostrar el código
-Descargar diagrama en formato SVG
+ibm-zxplore-zos-labs/
+├── cobol/             # Programas en Enterprise COBOL (lógica de negocio, JSON a HTML)
+├── jcl/               # Jobs batch, compilación y utilitarios (IEBGENER, IDCAMS, VSAM)
+├── rexx/              # Scripts de automatización e interacción en entorno TSO/USS
+└── uss-python/        # Scripts en z/OS UNIX (Python + ZOAU, Shell) y consultas Db2 SQL
 
 🧪 Laboratorios Destacados
 

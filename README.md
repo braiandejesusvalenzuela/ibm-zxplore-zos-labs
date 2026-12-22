@@ -1,41 +1,47 @@
-# 🖥️ IBM Z Xplore — z/OS Mainframe Labs
+🖥️ IBM Z Xplore — z/OS Mainframe Labs
 
-Repositorio con los laboratorios prácticos, scripts de automatización y programas desarrollados sobre un entorno empresarial **IBM Z (z/OS)** a través de **Visual Studio Code**, **Zowe CLI** e **IBM Z Open Editor**.
+Repositorio con los laboratorios prácticos, programas empresariales y scripts de automatización desarrollados sobre un entorno real IBM Z (z/OS) mediante Visual Studio Code, Zowe Explorer / Zowe CLI, IBM Z Open Editor y emulación TN3270.
 
----
+🏅 Certificaciones Oficiales de IBM
 
-## 🏅 Certificaciones Obtenidas / En Curso
+• ✅ IBM Z Xplore - Concepts (Emitida por IBM — Noviembre 2026)
+Administración de Data Sets (PS/PDS), comandos MVS, procesamiento batch con JCL, scripting en UNIX System Services (USS), REXX y automatización con Python + ZOAU.
+• ✅ IBM Z Xplore - Advanced (Emitida por IBM — Diciembre 2026)
+Programación y depuración en Enterprise COBOL (procesamiento de estructuras JSON y generación de reportes HTML), creación y consulta de clústeres VSAM mediante IDCAMS, gestión avanzada de PDS y administración remota con Zowe CLI.
+• 🔄 IBM Z Xplore - All Star (En curso — Diciembre 2026)
+Consultas analíticas en Db2 sobre z/OS, JCL avanzado, navegación en terminal 3270 (TSO/ISPF), seguridad RACF y monitoreo de trabajos en SDSF.
 
-* ✅ **IBM Z Xplore - Concepts** *(Emitida por IBM — Noviembre 2026)*  
-  Administración de Data Sets, comandos MVS, procesamiento batch con JCL, scripting en USS, REXX y automatización mediante Python + ZOAU.
-* 🔄 **IBM Z Xplore - Advanced** *(En curso — Diciembre 2026)*  
-  Programación y depuración en COBOL (JSON/HTML), gestión de archivos VSAM con IDCAMS, automatización avanzada en USS y Zowe CLI.
+📂 Estructura del Repositorio
 
----
+Mostrar el código
+Descargar diagrama en formato SVG
 
-## 📂 Estructura del Repositorio
+🧪 Laboratorios Destacados
 
-```text
-ibm-zxplore-zos-labs/
-├── jcl/               # Jobs de compilación, ejecución y utilitarios batch (IEBGENER, IDCAMS)
-├── cobol/             # Programas empresariales en COBOL (procesamiento de datos, JSON/HTML)
-├── rexx/              # Scripts de automatización en entorno TSO
-└── uss-python/        # Scripts en UNIX System Services (Python + ZOAU, Shell scripting)
-```
 
----
+Tecnología	Archivo / Laboratorio	Descripción Técnica
+COBOL
+	cobol/CBLJSON.cbl	Lectura y parseo de registros JSON en z/OS para generar reportes estructurados en HTML dentro de USS (CC 0000).
+VSAM / JCL
+	jcl/VSAMPRNT.jcl	Definición y carga de archivos indexados VSAM KSDS (REPRO) y extracción de registros mediante IDCAMS PRINT.
+REXX
+	rexx/GUESSNUM.rexx	Script interactivo en REXX con control de flujo, validación de entradas y manejo de variables en TSO/USS.
+Python / ZOAU
+	uss-python/members.py	Automatización de consulta y listado de miembros de librerías particionadas (PDS) utilizando Z Open Automation Utilities.
+Db2 / SQL
+	uss-python/consulta.sql	Consulta de agregación (GROUP BY, SUM, AVG) sobre tablas corporativas Db2 en z/OS con exportación de resultados.
 
-## 🛠️ Stack & Herramientas Utilizadas
+🧪 Laboratorios DestacadosExportar a Hojas de cálculo
 
-* **Sistema Operativo & Entorno:** IBM z/OS, TSO/ISPF, UNIX System Services (USS)
-* **Lenguajes & Batch:** COBOL, JCL (Job Control Language), REXX, Python 3, Bash
-* **Automatización & Datos:** ZOAU (Z Open Automation Utilities), VSAM / IDCAMS
-* **Herramientas de Desarrollo:** Visual Studio Code, Zowe Explorer, Zowe CLI, IBM Z Open Editor
+🛠️ Stack & Herramientas Utilizadas
 
----
+• Sistema Operativo & Subsistema: IBM z/OS, TSO/ISPF, UNIX System Services (USS), JES2
+• Lenguajes & Consultas: Enterprise COBOL, JCL (Job Control Language), REXX, SQL (Db2), Python 3, Bash
+• Datos & Utilitarios: VSAM (KSDS), IDCAMS, IEBGENER, ZOAU (Z Open Automation Utilities)
+• Entorno & Conectividad: Visual Studio Code, Zowe Explorer, Zowe CLI, IBM Z Open Editor, Db2 Developer Extension, Vista TN3270
 
-## 👨‍💻 Autor
+👨‍💻 Autor
 
-**Braian de Jesús Valenzuela**  
-Estudiante de último año de Análisis de Sistemas (IFTS 21) | Mainframe & Full Stack Developer  
-🌐 [Portfolio Web]([https://netlify.app](https://braiandejesusvalenzuela.netlify.app/))
+Braian de Jesús Valenzuela
+Estudiante de último año de Análisis de Sistemas (IFTS 21) | Mainframe & Full Stack Developer
+🌐 Portfolio Web • 💼 LinkedIn

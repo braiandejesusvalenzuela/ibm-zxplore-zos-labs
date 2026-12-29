@@ -77,3 +77,11 @@ ibm-zxplore-zos-labs/
 **Braian de Jesús Valenzuela**  
 Estudiante de último año de Análisis de Sistemas (IFTS 21) | Mainframe & Full Stack Developer  
 🌐 [Portfolio Web](https://github.io) • 💼 [LinkedIn](https://linkedin.com)
+
+
+<a href="https://www.linkedin.com/in/braian-valenzuela-dejesus">
+<img src="https://raw.githubusercontent.com/braiandejesusvalenzuela/braiandejesusvalenzuela/main/assets/btn-linkedin-v2.svg" alt="LinkedIn" width="260"/>
+</a>
+<a href="https://braiandejesusvalenzuela.netlify.app/">
+<img src="https://raw.githubusercontent.com/braiandejesusvalenzuela/braiandejesusvalenzuela/main/assets/btn-portfolio-v3.svg" alt="Porfolio" width="260"/>
+</a>
